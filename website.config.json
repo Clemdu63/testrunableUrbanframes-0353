@@ -1,1 +1,12 @@
-{"id":"6oe9ecyz401zhuu94z5gynrcxcx0xs5o","name":"My Website","description":"A website built with Runable","url":"https://example.com","ogImage":"/og-image.png","favicon":"/vite.svg","twitter":{"card":"summary_large_image","site":"@runable"},"themeColor":"#000000","previewPort":4107,"previewUrl":"https://4107-it4dt5unp36nbry373mot.e2b.app"}
+{
+  "id": "6oe9ecyz401zhuu94z5gynrcxcx0xs5o",
+  "name": "Urban Frames production",
+  "description": "A website built with Runable",
+  "url": "https://urbanframes.fr",
+  "favicon": "https://storage.googleapis.com/runable_files/9J06MfBMzBsBiu7HyHk92nwNXqZRBHT4/temp/30c09733-8083-4075-a0dd-07a50ed8e39e?GoogleAccessId=runable-production%40runable-458805.iam.gserviceaccount.com&Expires=1798664746&Signature=h2t%2FwOV5ZXkYhUmWX7OwyoZMjV%2Fkbz3IayQfPqJg6pHfNvD1ihpyZ9U%2BtltGTMhKS3sA4z5Ua11xcQ2msv9awF88fucVar972QFCa3PFam4OKdoDRhqIh8wswvSGYcW0SmcCI4UgO2IGuqRmK56znHW12yJBtIVm%2FWGPs9fd6mhqRAIs0NL%2BjyAcr7Sj4PPfofS0qH9mh33iMr%2FoxoL8SFsSU0nFz8AzDCk2xY43VGhZlInk2u5D2gimFL%2BJD03VGS2yUP%2BJBext7FcGpCZjJoTTJUOMu1n1yaOa0T1w9a4JMb3oBNsKcGvEwQBo0R8YJndQIPTBcA7%2FXv%2BmfnWvUg%3D%3D",
+  "twitter": {
+    "card": "summary_large_image",
+    "site": ""
+  },
+  "themeColor": "#000000"
+}
